@@ -1,6 +1,6 @@
 Identifier: eos7m30
 Slug: admet-ai-exact
-Status: In maintenance
+Status: Ready
 Title: ADMET properties prediction
 Description: Profiles a compound across the 41 ADMET endpoints of the 
   Therapeutics Data Commons collection (v0.4.1), 31 of them classification tasks
@@ -40,7 +40,7 @@ Source Code: https://github.com/swansonk14/admet_ai
 License: MIT
 Contributor: GemmaTuron
 Incorporation Date: '2025-06-17'
-Last Packaging Date: '2026-07-06'
+Last Packaging Date: '2026-12-16'
 Release: v1.0.2
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos7m30.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos7m30
@@ -50,9 +50,9 @@ Docker Architecture:
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos7m30_v1.sif
 Model Size: 9.0
 Environment Size: 1676.0
-Image Size: 6023.19
-Computational Performance 1: 35.95
-Computational Performance 2: 25.22
-Computational Performance 3: 27.61
-Computational Performance 4: 81.41
-Computational Performance 5: 331.75
+Image Size: 496.75
+Computational Performance 1: 29.92
+Computational Performance 2: 20.35
+Computational Performance 3: 21.9
+Computational Performance 4: 72.78
+Computational Performance 5: 301.87
