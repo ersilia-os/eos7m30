@@ -1,7 +1,7 @@
 python: "3.10"
 commands:
+    - ["pip", "torch", "2.4.1", "--index-url", "https://download.pytorch.org/whl/cpu"]
     - ["pip", "tensorboardX", "2.0"]
     - ["pip", "admet-ai", "1.2.0"]
     - ["pip", "numpy", "1.23.5"]
     - ["pip", "protobuf", "3.20.0"]
-    - ["pip", "torch", "1.12.0"]
