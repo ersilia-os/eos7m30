@@ -3,7 +3,7 @@
 Profiles a compound across the 41 ADMET endpoints of the Therapeutics Data Commons collection (v0.4.1), 31 of them classification tasks and 10 regressions, and adds eight RDKit physicochemical properties for context. The shipped models are two multitask Chemprop-RDKit networks, one for the 31 classification and one for the 10 regression endpoints, each an ensemble of five random-split models; the TDC leaderboard rank Swanson and colleagues report came from separate single-task, scaffold-split models. This build returns the raw predictions without the DrugBank percentile comparison.
 
 This model was incorporated on 2025-06-17.
-Last packaged on 2026-07-06.
+Last packaged on 2026-12-16.
 
 ## Information
 ### Identifiers
@@ -52,12 +52,12 @@ _10 of 49 columns are shown_
 ### Resource Consumption
 - **Model Size (Mb):** `9`
 - **Environment Size (Mb):** `1676`
-- **Image Size (Mb):** `6023.19`
+- **Image Size (Mb):** `496.75`
 
 **Computational Performance (seconds):**
-- 10 inputs: `35.95`
-- 100 inputs: `27.61`
-- 10000 inputs: `331.75`
+- 10 inputs: `29.92`
+- 100 inputs: `21.9`
+- 10000 inputs: `301.87`
 
 ### References
 - **Source Code**: [https://github.com/swansonk14/admet_ai](https://github.com/swansonk14/admet_ai)
