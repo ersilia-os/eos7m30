@@ -2,15 +2,14 @@ Identifier: eos7m30
 Slug: admet-ai-exact
 Status: In maintenance
 Title: ADMET properties prediction
-Description: Profiles a compound across the 41 ADMET endpoints of the
-  Therapeutics Data Commons collection (v0.4.1), 31 of them classification
-  tasks and 10 regressions, and adds eight RDKit physicochemical properties
-  for context. The shipped models are two multitask Chemprop-RDKit networks,
-  one for the 31 classification and one for the 10 regression endpoints, each
-  an ensemble of five random-split models; the TDC leaderboard rank Swanson
-  and colleagues report came from separate single-task, scaffold-split models.
-  This build returns the raw predictions without the DrugBank percentile
-  comparison.
+Description: Profiles a compound across the 41 ADMET endpoints of the 
+  Therapeutics Data Commons collection (v0.4.1), 31 of them classification tasks
+  and 10 regressions, and adds eight RDKit physicochemical properties for 
+  context. The shipped models are two multitask Chemprop-RDKit networks, one for
+  the 31 classification and one for the 10 regression endpoints, each an 
+  ensemble of five random-split models; the TDC leaderboard rank Swanson and 
+  colleagues report came from separate single-task, scaffold-split models. This 
+  build returns the raw predictions without the DrugBank percentile comparison.
 Deployment:
   - Local
 Source: Local
@@ -49,8 +48,8 @@ Docker Architecture:
   - AMD64
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos7m30_v1.sif
-Model Size: 1.0
-Environment Size: 6050.0
+Model Size: 9.0
+Environment Size: 1676.0
 Image Size: 6023.19
 Computational Performance 1: 35.95
 Computational Performance 2: 25.22
